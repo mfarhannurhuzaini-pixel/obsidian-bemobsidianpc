@@ -6,8 +6,8 @@ A connected revision vault for the five prescribed Language B themes. Each theme
 Explore the nature of the self and how individuals and communities express who they are.
  Explore the events, journeys and encounters that shape individual and shared lives.
 Explore how human creativity, science and innovation shape communication, culture and the future.
-- [[Social Organization/README|Social Organization]] — Explore how people organise themselves through relationships, communities, institutions, laws and shared systems.
-- [[Sharing the Planet/README|Sharing the Planet]] — Explore global challenges and opportunities that affect people, communities and the natural environment.
+ Explore how people organise themselves through relationships, communities, institutions, laws and shared systems.
+ — Explore global challenges and opportunities that affect people, communities and the natural environment.
 
 ## How to use this vault
 - Start with a theme page, then open its core subthemes.
